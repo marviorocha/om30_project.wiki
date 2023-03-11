@@ -19,6 +19,7 @@ Dados do munícipe: `Nome completo, CPF, CNS(cartão nacional de saúde), Email,
 1.5 Foto do munícipe deve ser tamanhos diferentes para servir vários casos. Ter uma entidade relacionada chamada Endereço. Essa entidade salva o endereço relacionado ao munícipe. 
 
 **As seguintes regras devem ser seguidas:**
+
 2.1 Campos: `CEP, Logradouro, complemento, bairro, cidade, UF e código IBGE`; 
 
 2.2 Todos os dados são obrigatórios, exceto complemento e código IBGE; 
